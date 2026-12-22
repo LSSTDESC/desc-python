@@ -113,7 +113,7 @@ dependencies:
   - tjpcov
   - treecorr
   - vim
-  - xgboost
+  - xgboost ==3.4.1
   - yaml
   - pip:
     - ceci
