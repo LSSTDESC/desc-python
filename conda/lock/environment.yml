@@ -125,5 +125,6 @@ dependencies:
     - git+https://github.com/jlvdb/hyperbolic@b88b107a291fa16c2006cf971ce610248d58e94c
     - lsstdesc-dataregistry
     - lsst-desc-dsf
+    - "nvidia-nccl-cu13<2.32"
     - pybinny
     - pz-rail[algos]
